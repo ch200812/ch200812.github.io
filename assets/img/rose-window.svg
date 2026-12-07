@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" role="img" aria-labelledby="roseTitle roseDesc">
+<title id="roseTitle">一扇发光的哥特玫瑰窗</title>
+<desc id="roseDesc">金色窗棂与蓝、红、琥珀色玻璃组成的玫瑰窗，嵌在尖拱石框之中，下方是三扇彩色玻璃长窗。</desc>
+
+<defs>
+  <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3a3339"/>
+    <stop offset=".38" stop-color="#211d24"/>
+    <stop offset=".66" stop-color="#2c262d"/>
+    <stop offset="1" stop-color="#17141a"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f2d79a"/>
+    <stop offset=".35" stop-color="#c9a45c"/>
+    <stop offset=".7" stop-color="#8a6a33"/>
+    <stop offset="1" stop-color="#e0bd77"/>
+  </linearGradient>
+  <linearGradient id="goldSoft" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8a6a33"/>
+    <stop offset=".5" stop-color="#e6c887"/>
+    <stop offset="1" stop-color="#8a6a33"/>
+  </linearGradient>
+  <radialGradient id="night" cx="50%" cy="38%" r="72%">
+    <stop offset="0" stop-color="#27202c"/>
+    <stop offset=".55" stop-color="#141118"/>
+    <stop offset="1" stop-color="#08070a"/>
+  </radialGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#f6dda0" stop-opacity=".85"/>
+    <stop offset=".35" stop-color="#c9a45c" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#c9a45c" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="sapphire" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4d7fb3"/>
+    <stop offset=".5" stop-color="#1f3f68"/>
+    <stop offset="1" stop-color="#0d1d33"/>
+  </linearGradient>
+  <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#c0564a"/>
+    <stop offset=".5" stop-color="#7c231f"/>
+    <stop offset="1" stop-color="#3a0f10"/>
+  </linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f3cd7a"/>
+    <stop offset=".5" stop-color="#b57a2e"/>
+    <stop offset="1" stop-color="#5c3a16"/>
+  </linearGradient>
+  <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7fa083"/>
+    <stop offset=".5" stop-color="#345744"/>
+    <stop offset="1" stop-color="#11251b"/>
+  </linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8b6f9e"/>
+    <stop offset=".5" stop-color="#4a3059"/>
+    <stop offset="1" stop-color="#1d1028"/>
+  </linearGradient>
+  <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="7" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="bigGlow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="26"/>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="n"/>
+    <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+    <feComponentTransfer in="g" result="g2"><feFuncA type="linear" slope=".075"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="g2" mode="overlay"/>
+  </filter>
+  <pattern id="leads" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <path d="M0 0H34M0 0V34" stroke="#0a090c" stroke-width="2.2" opacity=".8"/>
+  </pattern>
+  <pattern id="leadsSmall" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <path d="M0 0H18M0 0V18" stroke="#0a090c" stroke-width="1.4" opacity=".85"/>
+  </pattern>
+</defs>
+
+
+<g opacity=".95">
+  <path d="M24,846 L24,270 L44,190 L64,270 L64,846 Z" fill="url(#stone)" stroke="#0b090d" stroke-width="2"/>
+  <path d="M576,846 L576,270 L596,190 L616,270 L616,846 Z" fill="url(#stone)" stroke="#0b090d" stroke-width="2"/>
+  <path d="M44,205 L44,300 M596,205 L596,300" stroke="url(#gold)" stroke-width="2" opacity=".55"/>
+  <path d="M26,846 L26,330 C26,196 150,104 320,64 C490,104 614,196 614,330 L614,846 Z" fill="url(#stone)" stroke="#08060a" stroke-width="4"/>
+  <path d="M48,846 L48,334 C48,210 166,122 320,86 C474,122 592,210 592,334 L592,846 Z" fill="#0a080d" stroke="url(#gold)" stroke-width="2.4"/>
+</g>
+<path d="M62,846 L62,338 C62,218 174,132 320,98 C466,132 578,218 578,338 L578,846 Z" fill="url(#night)"/>
+<circle cx="82" cy="120" r="0.7" fill="#e8d7ae" opacity="0.18"/>
+<circle cx="89" cy="201" r="1.15" fill="#e8d7ae" opacity="0.48"/>
+<circle cx="110" cy="194" r="1.15" fill="#e8d7ae" opacity="0.18"/>
+<circle cx="320" cy="352" r="286" fill="url(#glow)" opacity=".55"/>
+<circle cx="320" cy="352" r="212" fill="url(#stone)" stroke="#0b090d" stroke-width="3"/>
+<circle cx="320" cy="352" r="205" fill="none" stroke="url(#gold)" stroke-width="2.2"/>
+<circle cx="320" cy="352" r="196" fill="#0b0910" stroke="#171219" stroke-width="8"/>
+<circle cx="320" cy="352" r="192" fill="url(#glow)"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="320.0" cy="242.2" rx="37.24" ry="64.68" transform="rotate(0.0 320.0 242.2)" fill="url(#sapphire)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="320.0" cy="187.4" rx="19.6" ry="19.6" transform="rotate(0.0 320.0 187.4)" fill="url(#amber)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="320.0" y1="316.7" x2="320.0" y2="159.9" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="374.9" cy="256.9" rx="37.24" ry="64.68" transform="rotate(30.0 374.9 256.9)" fill="url(#ruby)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="402.3" cy="209.4" rx="19.6" ry="19.6" transform="rotate(30.0 402.3 209.4)" fill="url(#violet)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="337.6" y1="321.4" x2="416.0" y2="185.7" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="415.1" cy="297.1" rx="37.24" ry="64.68" transform="rotate(60.0 415.1 297.1)" fill="url(#sapphire)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="462.6" cy="269.7" rx="19.6" ry="19.6" transform="rotate(60.0 462.6 269.7)" fill="url(#ruby)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="350.6" y1="334.4" x2="486.3" y2="256.0" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="429.8" cy="352.0" rx="37.24" ry="64.68" transform="rotate(90.0 429.8 352.0)" fill="url(#amber)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="484.6" cy="352.0" rx="19.6" ry="19.6" transform="rotate(90.0 484.6 352.0)" fill="url(#sapphire)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="355.3" y1="352.0" x2="512.1" y2="352.0" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="415.1" cy="406.9" rx="37.24" ry="64.68" transform="rotate(120.0 415.1 406.9)" fill="url(#violet)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="462.6" cy="434.3" rx="19.6" ry="19.6" transform="rotate(120.0 462.6 434.3)" fill="url(#emerald)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="350.6" y1="369.6" x2="486.3" y2="448.0" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="374.9" cy="447.1" rx="37.24" ry="64.68" transform="rotate(150.0 374.9 447.1)" fill="url(#ruby)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="402.3" cy="494.6" rx="19.6" ry="19.6" transform="rotate(150.0 402.3 494.6)" fill="url(#ruby)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="337.6" y1="382.6" x2="416.0" y2="518.3" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="320.0" cy="461.8" rx="37.24" ry="64.68" transform="rotate(180.0 320.0 461.8)" fill="url(#sapphire)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="320.0" cy="516.6" rx="19.6" ry="19.6" transform="rotate(180.0 320.0 516.6)" fill="url(#sapphire)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="320.0" y1="387.3" x2="320.0" y2="544.1" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="265.1" cy="447.1" rx="37.24" ry="64.68" transform="rotate(210.0 265.1 447.1)" fill="url(#emerald)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="237.7" cy="494.6" rx="19.6" ry="19.6" transform="rotate(210.0 237.7 494.6)" fill="url(#amber)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="302.4" y1="382.6" x2="224.0" y2="518.3" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="224.9" cy="406.9" rx="37.24" ry="64.68" transform="rotate(240.0 224.9 406.9)" fill="url(#ruby)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="177.4" cy="434.3" rx="19.6" ry="19.6" transform="rotate(240.0 177.4 434.3)" fill="url(#emerald)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="289.4" y1="369.6" x2="153.7" y2="448.0" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="210.2" cy="352.0" rx="37.24" ry="64.68" transform="rotate(270.0 210.2 352.0)" fill="url(#sapphire)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="155.4" cy="352.0" rx="19.6" ry="19.6" transform="rotate(270.0 155.4 352.0)" fill="url(#sapphire)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="284.7" y1="352.0" x2="127.9" y2="352.0" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="224.9" cy="297.1" rx="37.24" ry="64.68" transform="rotate(300.0 224.9 297.1)" fill="url(#amber)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="177.4" cy="269.7" rx="19.6" ry="19.6" transform="rotate(300.0 177.4 269.7)" fill="url(#ruby)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="289.4" y1="334.4" x2="153.7" y2="256.0" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<g filter="url(#softGlow)" opacity=".96">
+<ellipse cx="265.1" cy="256.9" rx="37.24" ry="64.68" transform="rotate(330.0 265.1 256.9)" fill="url(#emerald)" stroke="#0a090c" stroke-width="3"/>
+</g>
+<ellipse cx="237.7" cy="209.4" rx="19.6" ry="19.6" transform="rotate(330.0 237.7 209.4)" fill="url(#sapphire)" stroke="url(#gold)" stroke-width="2"/>
+<line x1="302.4" y1="321.4" x2="224.0" y2="185.7" stroke="url(#gold)" stroke-width="2" opacity=".75"/>
+<circle cx="320" cy="352" r="60.76" fill="none" stroke="url(#gold)" stroke-width="2.2"/>
+<circle cx="320" cy="352" r="39.2" fill="url(#ruby)" stroke="#0a090c" stroke-width="3"/>
+<ellipse cx="320.0" cy="329.5" rx="11.76" ry="16.66" transform="rotate(0 320.0 329.5)" fill="url(#amber)" stroke="#0a090c" stroke-width="2"/>
+<ellipse cx="339.5" cy="340.7" rx="11.76" ry="16.66" transform="rotate(60 339.5 340.7)" fill="url(#amber)" stroke="#0a090c" stroke-width="2"/>
+<ellipse cx="339.5" cy="363.3" rx="11.76" ry="16.66" transform="rotate(120 339.5 363.3)" fill="url(#amber)" stroke="#0a090c" stroke-width="2"/>
+<ellipse cx="320.0" cy="374.5" rx="11.76" ry="16.66" transform="rotate(180 320.0 374.5)" fill="url(#amber)" stroke="#0a090c" stroke-width="2"/>
+<ellipse cx="300.5" cy="363.3" rx="11.76" ry="16.66" transform="rotate(240 300.5 363.3)" fill="url(#amber)" stroke="#0a090c" stroke-width="2"/>
+<ellipse cx="300.5" cy="340.7" rx="11.76" ry="16.66" transform="rotate(300 300.5 340.7)" fill="url(#amber)" stroke="#0a090c" stroke-width="2"/>
+<circle cx="320" cy="352" r="10.78" fill="url(#gold)" stroke="#0a090c" stroke-width="2"/>
+<g class="shafts" opacity=".38">
+<path d="M120,430 L30,860 L160,860 Z" fill="url(#gold)" opacity="0.090"/>
+<path d="M210,430 L120,860 L250,860 Z" fill="url(#gold)" opacity="0.108"/>
+<path d="M320,430 L230,860 L360,860 Z" fill="url(#gold)" opacity="0.126"/>
+<path d="M430,430 L340,860 L470,860 Z" fill="url(#gold)" opacity="0.144"/>
+<path d="M520,430 L430,860 L560,860 Z" fill="url(#gold)" opacity="0.162"/>
+</g>
+
+<g>
+  <clipPath id="lc1"><path d="M102,846 L102,672 Q102,627.36 156.0,610 Q210,627.36 210,672 L210,846 Z"/></clipPath>
+  <path d="M102,846 L102,672 Q102,627.36 156.0,610 Q210,627.36 210,672 L210,846 Z" fill="url(#sapphire)"/>
+  <g clip-path="url(#lc1)">
+    <rect x="102" y="610" width="108" height="236" fill="url(#leadsSmall)"/>
+    <circle cx="156.0" cy="723.28" r="29.160000000000004" fill="url(#ruby)" stroke="#0a090c" stroke-width="3"/>
+    <circle cx="156.0" cy="723.28" r="14.040000000000001" fill="url(#amber)" stroke="#0a090c" stroke-width="2"/>
+    <path d="M156.0,803.52 L186.24,846 L125.76,846 Z" fill="url(#emerald)" opacity=".8"/>
+  </g>
+  <path d="M102,846 L102,672 Q102,627.36 156.0,610 Q210,627.36 210,672 L210,846 Z" fill="none" stroke="url(#stone)" stroke-width="9"/>
+  <path d="M102,846 L102,672 Q102,627.36 156.0,610 Q210,627.36 210,672 L210,846 Z" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".9"/>
+  <circle cx="156.0" cy="619" r="5" fill="url(#gold)"/>
+</g>
+
+<g>
+  <clipPath id="lc2"><path d="M266,846 L266,652 Q266,603.04 320.0,584 Q374,603.04 374,652 L374,846 Z"/></clipPath>
+  <path d="M266,846 L266,652 Q266,603.04 320.0,584 Q374,603.04 374,652 L374,846 Z" fill="url(#sapphire)"/>
+  <g clip-path="url(#lc2)">
+    <rect x="266" y="584" width="108" height="262" fill="url(#leadsSmall)"/>
+    <circle cx="320.0" cy="709.76" r="29.160000000000004" fill="url(#ruby)" stroke="#0a090c" stroke-width="3"/>
+    <circle cx="320.0" cy="709.76" r="14.040000000000001" fill="url(#amber)" stroke="#0a090c" stroke-width="2"/>
+    <path d="M320.0,798.84 L350.24,846 L289.76,846 Z" fill="url(#emerald)" opacity=".8"/>
+  </g>
+  <path d="M266,846 L266,652 Q266,603.04 320.0,584 Q374,603.04 374,652 L374,846 Z" fill="none" stroke="url(#stone)" stroke-width="9"/>
+  <path d="M266,846 L266,652 Q266,603.04 320.0,584 Q374,603.04 374,652 L374,846 Z" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".9"/>
+  <circle cx="320.0" cy="593" r="5" fill="url(#gold)"/>
+</g>
+
+<g>
+  <clipPath id="lc3"><path d="M430,846 L430,672 Q430,627.36 484.0,610 Q538,627.36 538,672 L538,846 Z"/></clipPath>
+  <path d="M430,846 L430,672 Q430,627.36 484.0,610 Q538,627.36 538,672 L538,846 Z" fill="url(#sapphire)"/>
+  <g clip-path="url(#lc3)">
+    <rect x="430" y="610" width="108" height="236" fill="url(#leadsSmall)"/>
+    <circle cx="484.0" cy="723.28" r="29.160000000000004" fill="url(#ruby)" stroke="#0a090c" stroke-width="3"/>
+    <circle cx="484.0" cy="723.28" r="14.040000000000001" fill="url(#amber)" stroke="#0a090c" stroke-width="2"/>
+    <path d="M484.0,803.52 L514.24,846 L453.76,846 Z" fill="url(#emerald)" opacity=".8"/>
+  </g>
+  <path d="M430,846 L430,672 Q430,627.36 484.0,610 Q538,627.36 538,672 L538,846 Z" fill="none" stroke="url(#stone)" stroke-width="9"/>
+  <path d="M430,846 L430,672 Q430,627.36 484.0,610 Q538,627.36 538,672 L538,846 Z" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".9"/>
+  <circle cx="484.0" cy="619" r="5" fill="url(#gold)"/>
+</g>
+<rect x="72" y="842" width="496" height="12" fill="url(#stone)" stroke="url(#gold)" stroke-width="1.5"/>
+<rect x="24" y="60" width="592" height="792" fill="#c9a45c" opacity=".03" filter="url(#grain)"/>
+</svg>

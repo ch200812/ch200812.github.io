@@ -1,0 +1,10 @@
+# local build tooling and authorization artifacts — never publish
+_build/
+github-token.txt
+github-device.json
+*.token
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

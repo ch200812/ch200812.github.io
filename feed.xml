@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Vespergate · 暮门</title>
+  <link>https://ch200812.github.io/</link>
+  <description>Vespergate（暮门）是守门人的私人手记：关于石头、阴影、旧书、废墟与缓慢注视。没有算法，只有一些被反复修改过的句子。</description>
+  <language>zh-CN</language>
+  <lastBuildDate>Mon, 07 Dec 2026 02:03:06 +0000</lastBuildDate>
+  <atom:link href="https://ch200812.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+  <title>大教堂是一台让时间变慢的机器</title>
+  <link>https://ch200812.github.io/posts/the-cathedral-is-a-machine-for-slowing-time.html</link>
+  <guid isPermaLink="true">https://ch200812.github.io/posts/the-cathedral-is-a-machine-for-slowing-time.html</guid>
+  <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+  <category>建筑</category>
+  <description>我第一次在切斯特大教堂里坐下时，手机没电了。那是我那年第一次，被迫在一束光里待了四十分钟。</description>
+</item><item>
+  <title>石兽观察手册</title>
+  <link>https://ch200812.github.io/posts/a-field-guide-to-gargoyles.html</link>
+  <guid isPermaLink="true">https://ch200812.github.io/posts/a-field-guide-to-gargoyles.html</guid>
+  <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+  <category>石像</category>
+  <description>它们蹲在檐口，替我们看管那些说不出口的东西。</description>
+</item><item>
+  <title>我的时祷书</title>
+  <link>https://ch200812.github.io/posts/the-book-of-hours-i-keep.html</link>
+  <guid isPermaLink="true">https://ch200812.github.io/posts/the-book-of-hours-i-keep.html</guid>
+  <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+  <category>仪式</category>
+  <description>中世纪人按钟声生活。我没有钟声，只好用一杯茶和一支笔，把一天分成几段。</description>
+</item><item>
+  <title>修道院的冬天</title>
+  <link>https://ch200812.github.io/posts/winter-at-the-cloister.html</link>
+  <guid isPermaLink="true">https://ch200812.github.io/posts/winter-at-the-cloister.html</guid>
+  <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+  <category>漫游</category>
+  <description>雪落在废弃的回廊里，没有人扫。那一刻我忽然明白，废墟不是建筑的失败，而是它的晚年。</description>
+</item><item>
+  <title>魔鬼圣经与恐惧的尺寸</title>
+  <link>https://ch200812.github.io/posts/the-devils-bible.html</link>
+  <guid isPermaLink="true">https://ch200812.github.io/posts/the-devils-bible.html</guid>
+  <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
+  <category>旁注</category>
+  <description>一本被诅咒的书，往往比一本被祝福的书更让人想翻开。</description>
+</item>
+</channel>
+</rss>
